@@ -1,0 +1,6 @@
+@MarketSphere_ConvertX_HostAddress = http://localhost:5205
+
+GET {{MarketSphere_ConvertX_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
