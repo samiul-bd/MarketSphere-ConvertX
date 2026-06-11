@@ -1,0 +1,38 @@
+## Visual Studio Tooling
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Compile outputs
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+
+## Packages
+*.nupkg
+**/packages/*
+!**/packages/repositories.config
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+.history/
+
+## Operating System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
